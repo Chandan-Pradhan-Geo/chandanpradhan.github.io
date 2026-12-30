@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101411">
+  <meta name="description" content="Chandan Pradhan — Geologist focused on resource modelling, iron ore geology, mining geology and GIS.">
+  <title>Chandan Pradhan | Geologist & Resource Modelling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#101411;--panel:#171e19;--panel2:#1d2620;--line:#303b32;--text:#edf1e9;--muted:#a5b0a4;--gold:#d6a85f;--gold2:#f0c77f;--green:#849b78;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,#687b5f,var(--gold),#687b5f)}
+    header{position:sticky;top:0;z-index:20;background:rgba(16,20,17,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 15px Manrope;letter-spacing:.11em}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--gold2)}
+    .nav-cta{border:1px solid var(--line);padding:10px 15px;border-radius:4px;font-size:12px;color:var(--gold2)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding:78px 0 90px}
+    .eyebrow{font:500 11px "DM Mono";letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+    h1,h2,h3,p{margin-top:0}h1{font:800 clamp(44px,6vw,76px)/1.04 Manrope;letter-spacing:-.055em;margin:22px 0}.hero h1 em{font-style:normal;color:var(--gold)}
+    .lead{font-size:17px;color:#bac4b8;max-width:590px;line-height:1.8}.hero-actions{display:flex;gap:13px;margin-top:32px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:3px;font-weight:700;font-size:12px;letter-spacing:.04em;transition:.2s;border:1px solid var(--line)}
+    .btn.primary{background:var(--gold);color:#171711;border-color:var(--gold)}.btn.primary:hover{background:var(--gold2);transform:translateY(-2px)}
+    .btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+    .hero-note{font:11px "DM Mono";color:#788477;margin-top:27px;letter-spacing:.08em}
+    .hero-visual{position:relative;min-height:440px;border:1px solid #354037;background:linear-gradient(145deg,rgba(22,31,24,.1),rgba(10,14,11,.55)),url('https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=85') center/cover;border-radius:3px;overflow:hidden}
+    .hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(8,12,9,.88))}
+    .visual-label{position:absolute;z-index:1;bottom:25px;left:25px;right:25px;border-top:1px solid rgba(255,255,255,.3);padding-top:15px;display:flex;justify-content:space-between;gap:15px;font:10px "DM Mono";letter-spacing:.12em;color:#e7e8df}
+    .visual-stamp{position:absolute;z-index:1;top:22px;right:22px;border:1px solid rgba(240,199,127,.65);color:var(--gold2);padding:9px 12px;font:10px "DM Mono";letter-spacing:.1em;background:rgba(10,14,11,.4)}
+    .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}
+    .stat{padding:0 24px;border-right:1px solid var(--line)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{display:block;font:700 23px Manrope;color:var(--gold2)}.stat span{font:10px "DM Mono";color:var(--muted);letter-spacing:.09em;text-transform:uppercase}
+    section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.section-head h2{font:800 clamp(31px,4vw,45px) Manrope;letter-spacing:-.04em;margin:10px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:14px;margin:0}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.about-card{background:var(--panel);padding:30px;border:1px solid var(--line)}.about-card .big{font:700 54px Manrope;color:var(--gold);line-height:1}.about-card p{color:var(--muted);font-size:13px;margin:16px 0 0}
+    .about-copy p{color:#b8c2b6;font-size:15px}.about-copy p strong{color:var(--text)}.tag-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}.tag{border:1px solid var(--line);padding:7px 10px;color:#c3cdbf;font:10px "DM Mono";letter-spacing:.04em}
+    .projects{background:#131a15;border-top:1px solid #202a22;border-bottom:1px solid #202a22}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .project{background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:.25s}.project:hover{transform:translateY(-5px);border-color:#69795e}
+    .project-img{height:230px;background-size:cover;background-position:center;position:relative}.project-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,18,14,.55),transparent 65%)}
+    .project-body{padding:25px}.project-type{font:10px "DM Mono";color:var(--gold);letter-spacing:.13em;text-transform:uppercase}.project h3{font:700 21px Manrope;margin:10px 0}.project p{font-size:13px;color:var(--muted);margin-bottom:18px}.project-foot{border-top:1px solid var(--line);padding-top:15px;display:flex;justify-content:space-between;color:#8e9b8d;font:10px "DM Mono";letter-spacing:.05em}
+    .timeline{position:relative;margin-left:8px}.timeline:before{content:"";position:absolute;left:6px;top:5px;bottom:5px;width:1px;background:var(--line)}
+    .time-item{position:relative;padding:0 0 38px 38px}.time-item:before{content:"";position:absolute;left:1px;top:7px;width:11px;height:11px;background:var(--gold);border:3px solid var(--bg);border-radius:50%;box-shadow:0 0 0 1px var(--gold)}
+    .time-meta{font:10px "DM Mono";color:var(--gold);letter-spacing:.1em}.time-item h3{font:700 19px Manrope;margin:8px 0 3px}.time-item .org{font-size:13px;color:#d0d8cc}.time-item p{font-size:13px;color:var(--muted);max-width:760px;margin:10px 0 0}
+    .skills{background:#131a15;border-top:1px solid #202a22}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{border:1px solid var(--line);background:var(--panel);padding:22px}.skill .num{font:10px "DM Mono";color:var(--gold)}.skill h3{font:700 16px Manrope;margin:12px 0 8px}.skill p{font-size:12px;color:var(--muted);margin:0}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.edu{padding:25px;border:1px solid var(--line);background:var(--panel)}.edu small{font:10px "DM Mono";color:var(--gold);letter-spacing:.1em}.edu h3{font:700 18px Manrope;margin:10px 0 4px}.edu p{font-size:13px;color:var(--muted);margin:0}
+    .contact{padding:80px 0;background:linear-gradient(120deg,#202a20,#141b15);border-top:1px solid var(--line)}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}.contact h2{font:800 clamp(30px,4vw,46px) Manrope;letter-spacing:-.04em;margin:10px 0}.contact p{color:var(--muted);max-width:520px;margin:0}
+    footer{padding:25px 0;color:#788477;font:10px "DM Mono";letter-spacing:.08em}.footer-inner{display:flex;justify-content:space-between;gap:20px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#111812;padding:20px 25px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding:65px 0;gap:35px}.hero-visual{min-height:340px}.stats{grid-template-columns:repeat(2,1fr);gap:22px}.stat:nth-child(2){border:0}.stat:nth-child(3){padding-left:0}.about-grid{grid-template-columns:1fr;gap:25px}.section-head{display:block}.section-head p{margin-top:16px}.skill-grid{grid-template-columns:repeat(2,1fr)}.contact-inner{display:block}.contact-inner .btn{margin-top:25px}}
+    @media(max-width:540px){.wrap{width:min(100% - 32px,var(--max))}section{padding:75px 0}.project-grid,.education-grid,.skill-grid{grid-template-columns:1fr}.project-img{height:195px}.stat{padding:0 12px}.stat strong{font-size:20px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:8px}}
+    @media print{header,.hero-actions,.contact,.menu{display:none!important}body{background:white;color:#111}.wrap{width:100%}section{padding:25px 0}.project,.edu,.skill,.about-card{break-inside:avoid;background:white;color:#111;border:1px solid #ccc}.project p,.about-copy p,.time-item p,.edu p,.skill p{color:#333}.projects,.skills{background:white}.hero{min-height:0;padding:20px 0}.hero-visual{display:none}.stats{border-color:#aaa}.stat{border-color:#aaa}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">CHANDAN<span>.</span>PRADHAN</a>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">Profile</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Expertise</a><a href="#education">Education</a>
+      </div>
+      <a class="nav-cta" href="#contact">LET'S CONNECT ↗</a>
+      <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap" id="home">
+    <section class="hero">
+      <div class="reveal">
+        <div class="eyebrow">Geology · Mining · Resource Modelling</div>
+        <h1>Reading the earth.<br><em>Modelling</em> its value.</h1>
+        <p class="lead">I’m Chandan Pradhan, a geology professional interested in iron ore geology, mine geology, geological data analysis and 3D resource modelling.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">EXPLORE MY WORK <span>↗</span></a>
+          <button class="btn ghost" onclick="window.print()">PRINT / SAVE PROFILE AS PDF ↓</button>
+        </div>
+        <div class="hero-note">BASED IN INDIA · OPEN TO GEOLOGY & RESOURCE OPPORTUNITIES</div>
+      </div>
+      <div class="hero-visual reveal" role="img" aria-label="Industrial geological landscape">
+        <div class="visual-stamp">FIELD • DATA • INSIGHT</div>
+        <div class="visual-label"><span>GEOLOGY & RESOURCE EVALUATION</span><span>01 / 04</span></div>
+      </div>
+    </section>
+    <div class="stats reveal">
+      <div class="stat"><strong>3D</strong><span>Ore body modelling</span></div>
+      <div class="stat"><strong>GIS</strong><span>Spatial interpretation</span></div>
+      <div class="stat"><strong>QA/QC</strong><span>Sampling & grade control</span></div>
+      <div class="stat"><strong>Fe</strong><span>Iron ore geology</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">01 / Profile</div><h2>About me</h2></div><p>A practical blend of field geology, geological interpretation and data-led resource evaluation.</p></div>
+      <div class="about-grid">
+        <div class="about-card reveal"><div class="big">CP.</div><p><strong>Chandan Pradhan</strong><br>Geology Professional<br>India</p><p>Focus areas: Iron ore deposits · Resource modelling · Mine geology</p></div>
+        <div class="about-copy reveal">
+          <p>I am a geology professional with postgraduate training in Applied Geology from <strong>Indian Institute of Technology (ISM), Dhanbad</strong>. My interests span mineral exploration, iron ore deposits, geological modelling and the practical application of geoscience in mining operations.</p>
+          <p>My academic work includes 3D geological and geostatistical modelling of a Banded Iron Formation (BIF)-type iron ore deposit at Razorback Ridge, Southern Australia, using drillhole data and geological modelling workflows.</p>
+          <p>Through project and mine-site experience, I have worked around geological data, drilling, sampling, grade control, QA/QC and spatial mapping. I enjoy connecting field observations with reliable geological datasets to support better decisions.</p>
+          <div class="tag-list"><span class="tag">IRON ORE GEOLOGY</span><span class="tag">RESOURCE MODELLING</span><span class="tag">GRADE CONTROL</span><span class="tag">GEOSTATISTICS</span><span class="tag">GIS</span><span class="tag">EXPLORATION</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">02 / Selected work</div><h2>Projects & research</h2></div><p>Selected academic and applied geology work. Project descriptions can be expanded as reports, maps and model screenshots are added.</p></div>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=80')"></div>
+          <div class="project-body"><div class="project-type">Postgraduate dissertation · Australia</div><h3>3D Ore Body Modelling — Razorback Ridge</h3><p>Geological and geostatistical 3D ore body modelling of a BIF-type iron ore deposit in Southern Australia, using SARIG drillhole data. Workflow covered geological domaining, compositing, grade estimation and resource classification.</p><div class="project-foot"><span>LEAPFROG GEO / EDGE</span><span>01 ↗</span></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80')"></div>
+          <div class="project-body"><div class="project-type">Mine geology · India</div><h3>Iron Ore Mine Geology — Rowghat</h3><p>Exposure to mine geology activities at the Rowghat Iron Ore Project, including geological observations, drilling coordination, sampling, grade control support, QA/QC and geological data handling.</p><div class="project-foot"><span>FIELD GEOLOGY / QA/QC</span><span>02 ↗</span></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=80')"></div>
+          <div class="project-body"><div class="project-type">GIS & spatial analysis</div><h3>Geological Mapping & Spatial Data</h3><p>Use of GIS and mapping tools for geological data visualization, spatial interpretation, map preparation and integration of field information.</p><div class="project-foot"><span>QGIS / GLOBAL MAPPER</span><span>03 ↗</span></div></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-img" style="background-image:url('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=80')"></div>
+          <div class="project-body"><div class="project-type">Industrial training · Odisha</div><h3>Guali Iron Ore Mines — OMC</h3><p>Internship exposure to iron ore mine geology, including drillhole logging, geological classification and reserve estimation-related work.</p><div class="project-foot"><span>CORE LOGGING / AUTOCAD</span><span>04 ↗</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">03 / Career path</div><h2>Experience</h2></div><p>Professional and field experience across operating mines and academic geology.</p></div>
+      <div class="timeline">
+        <div class="time-item reveal"><div class="time-meta">DEC 2025 — PRESENT · CHHATTISGARH</div><h3>Geology — Rowghat Iron Ore Project</h3><div class="org">Kalinga Commercial Corporation Limited (KCCL)</div><p>Mine geology exposure including drilling and geological data coordination, blast-hole and production sampling, grade control support, QA/QC activities, stockpile and blending calculations, and geological/GIS work.</p></div>
+        <div class="time-item reveal"><div class="time-meta">JUN 2023 — JUL 2023 · ODISHA</div><h3>Geology Intern — Guali Iron Ore Mines</h3><div class="org">Odisha Mining Corporation (OMC)</div><p>One-month internship involving logging of 17 drillholes, EFG classification and AutoCAD-based reserve estimation exercises.</p></div>
+        <div class="time-item reveal"><div class="time-meta">2024 — 2025</div><h3>Postgraduate Research — Applied Geology</h3><div class="org">IIT (ISM) Dhanbad</div><p>Research focused on 3D geological and geostatistical modelling of a BIF-type iron ore deposit using drillhole data and resource estimation methods.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">04 / Capabilities</div><h2>Technical expertise</h2></div><p>Tools and workflows used across geological modelling, spatial analysis and mine geology.</p></div>
+      <div class="skill-grid">
+        <div class="skill reveal"><div class="num">01 / MODELLING</div><h3>3D Geological Modelling</h3><p>Leapfrog Geo & Edge · Geological domaining · Ore body interpretation</p></div>
+        <div class="skill reveal"><div class="num">02 / RESOURCE</div><h3>Resource Estimation</h3><p>Compositing · Geostatistics · Block modelling concepts · Kriging</p></div>
+        <div class="skill reveal"><div class="num">03 / MINING</div><h3>Mine Geology</h3><p>Drillhole logging · Sampling · Grade control · QA/QC · Ore-waste interpretation</p></div>
+        <div class="skill reveal"><div class="num">04 / SPATIAL</div><h3>GIS & Mapping</h3><p>QGIS · Global Mapper · Google Earth Pro · Spatial data visualization</p></div>
+        <div class="skill reveal"><div class="num">05 / DESIGN</div><h3>CAD & Survey Data</h3><p>AutoCAD · Civil 3D · Survey data handling · Geological plans</p></div>
+        <div class="skill reveal"><div class="num">06 / DATA</div><h3>Data & Analysis</h3><p>Excel · Python · Statistical analysis · Geological dataset management</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">05 / Academic background</div><h2>Education</h2></div><p>A strong foundation in geology, supported by postgraduate research and competitive examination performance.</p></div>
+      <div class="education-grid">
+        <div class="edu reveal"><small>POSTGRADUATE · 2024–2025</small><h3>M.Sc. Tech / Applied Geology</h3><p>Indian Institute of Technology (Indian School of Mines), Dhanbad</p></div>
+        <div class="edu reveal"><small>UNDERGRADUATE · 2019–2022</small><h3>Graduation in Geology</h3><p>Dharanidhar University, Odisha</p></div>
+        <div class="edu reveal"><small>ACHIEVEMENT · 2022</small><h3>IIT-JAM — Geology</h3><p>All India Rank 77</p></div>
+        <div class="edu reveal"><small>HIGHER SECONDARY · 2019</small><h3>Class XII</h3><p>Saraswati Vidya Mandir, Champua, Odisha</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <div><div class="eyebrow">06 / Get in touch</div><h2>Let's talk geology.</h2><p>Interested in mineral exploration, resource modelling, mine geology or technical collaboration? I’d be glad to connect.</p></div>
+      <a class="btn primary" href="mailto:YOUR_EMAIL@example.com?subject=Geology%20Portfolio%20Enquiry">EMAIL ME ↗</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> CHANDAN PRADHAN</span><span>GEOLOGY · RESOURCE MODELLING · MINING</span><span>BUILT FOR THE FIELD & BEYOND.</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
